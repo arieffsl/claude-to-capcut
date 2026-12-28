@@ -1,0 +1,9 @@
+.venv/
+.DS_Store
+.env
+sessions/*
+!sessions/.gitkeep
+presets/*
+!presets/.gitkeep
+.claude/settings.local.json
+__pycache__/
