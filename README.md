@@ -76,10 +76,8 @@ claude --version
 
 ### 4. Clone repo
 
-Ganti `<url-repo>` dengan alamat repo ini.
-
 ```bash
-git clone <url-repo> editing-agenticai
+git clone https://github.com/arieffsl/claude-to-capcut.git editing-agenticai
 cd editing-agenticai
 ```
 
